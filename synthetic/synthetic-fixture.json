@@ -1,0 +1,41 @@
+{
+  "schema": "WR-SYNTHETIC/v1",
+  "project": {
+    "fixtureId": "WR-SYN-001",
+    "kind": "fictional_project",
+    "project": {
+      "id": "fictional-harbor",
+      "title": "Clockwork Harbor"
+    },
+    "scenes": [
+      {
+        "id": "scene-002",
+        "title": "Lanterns at Dawn",
+        "text": "A fictional crew counts three lanterns."
+      },
+      {
+        "id": "scene-001",
+        "title": "Brass Lantern",
+        "text": "A clockwork boat waits by the dock."
+      }
+    ],
+    "characters": [
+      {
+        "id": "character-001",
+        "label": "Mira Vale"
+      }
+    ]
+  },
+  "roster": {
+    "fixtureId": "WR-SYN-002",
+    "kind": "fictional_roster",
+    "roles": [
+      {
+        "id": "role-001",
+        "label": "Continuity reader",
+        "objective": "Check the invented scene sequence.",
+        "mode": "stub"
+      }
+    ]
+  }
+}
