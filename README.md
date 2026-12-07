@@ -1,5 +1,7 @@
 # Hapa Writers’ Room Prototype
 
+[Public demo](https://calderwong.github.io/hapa-prototype-demos/writers-room/) · Interactive prototype walkthrough with fictional data.
+
 Writers’ Room is an Electron app prototype for developing and reviewing writing passes. This repository holds a small source handoff for people and agents who can access GitHub.
 
 The handoff includes two standalone Node modules that use fictional data and built-in Node APIs. The preview adapter validates and normalizes a fictional project and roster. The synthetic writing-pass module exercises a revisioned review lifecycle in memory. Tests for those two scopes live beside the fixtures.
