@@ -6,9 +6,16 @@ Writers’ Room is an Electron app prototype for developing and reviewing writin
 
 The handoff includes two standalone Node modules that use fictional data and built-in Node APIs. The preview adapter validates and normalizes a fictional project and roster. The synthetic writing-pass module exercises a revisioned review lifecycle in memory. Tests for those two scopes live beside the fixtures.
 
+## Run the synthetic tests
+
+Use Node.js 26 LTS and start at the repository root. Both fixtures run offline with Node’s built-in test runner. No package install is needed.
+
 ```sh
-node --test synthetic/adapter.test.mjs synthetic/writing-pass.test.mjs
+cd synthetic
+node --permission --allow-fs-read=. --test --test-isolation=none adapter.test.mjs writing-pass.test.mjs
 ```
+
+Expect 14 tests to pass and 0 to fail. The read grant covers the `synthetic/` directory. Both test files run in one process so child processes can stay disabled. The last test checks that network access, child processes, worker threads, file writes and native addons are all denied.
 
 The Electron application and macOS launch have not been validated. The exact canonical writing-pass module is included under `reference/` for source review. It depends on the canonical policy module, which is outside this handoff. The synthetic module implements its own fixture contract.
 
