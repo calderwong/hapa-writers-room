@@ -17,3 +17,14 @@ The Electron application and macOS launch have not been validated. The exact can
 The canonical local source revision is `a256f6c1c2e7d48cb7edc0c4311b6c1967c93363`. The reference file preserves the exact bytes of `desktop/writing-pass.mjs`, Git blob `7a107ec903f6adb77dcddde406d0b54ee3ebccd2`. It was written by a Hapa agent at CJ’s direction, per the project owner. The standalone modules and fictional fixtures were authored for this handoff’s test scope. This repository starts with the screened source snapshot; canonical history is retained separately.
 
 The included code and authored synthetic test fixtures are MIT-licensed. This README is owned Hapa documentation under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+
+## Maintainer checks
+
+See the [agent guide](AGENTS.md) for verification steps and data boundaries. The [manifest](hapa-node.json) identifies this project. A checkout alone does not start a service.
+
+## Interface coverage
+
+| Capability | UI | API | CLI | Data source | Authorization | Verification | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Review the public fictional project adapter and writing-pass lifecycle | Offline demo | In-memory synthetic modules | Node test runner | Fictional project and roster | Public examples only | [Scoped check](AGENTS.md#verification) | Public handoff |
